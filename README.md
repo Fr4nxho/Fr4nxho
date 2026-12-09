@@ -10,7 +10,7 @@
 
 ## Sobre mí
 
-Hola, soy Francho (Anderson). Estudio Ingeniería de Sistemas en la UPN, voy en el 7mo ciclo y vivo en Lima.
+Hola, soy Francho (Anderson). Estudio Ingeniería de Sistemas en la UPN, voy en el octavo ciclo.
 
 Lo que más me llama la atención es la IA y el machine learning. Estoy armando proyectos chicos que corran en cualquier compu y que se puedan probar desde el navegador, nada que necesite una máquina potente.
 
