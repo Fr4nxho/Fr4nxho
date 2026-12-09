@@ -2,8 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:2c5364,100:7b2ff7&text=Francho%20Sierralta&fontColor=ffffff&fontSize=48&fontAlignY=40" alt="Francho Sierralta" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&lines="Dale+F5+tu+confía" alt="" />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=360&lines=Dale+F5+tu+conf%C3%ADa" alt="Dale F5 tu confía" />
+  
 </div>
 
 ---
